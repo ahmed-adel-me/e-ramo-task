@@ -1,26 +1,70 @@
 @import "tailwindcss";
 
 :root {
+  /* Brand Colors */
+  --primary: #365327;
+  --primary-hover: #2a4120;
   --background: #ffffff;
   --foreground: #171717;
+  --footer-bg: #f3f5f6;
+  --accent-beige: #e7caaa;
+  --accent-light: #fffaf5;
+  --accent-peach: #f8e9d9;
 }
 
 @theme inline {
+  /* Background Colors */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  /* Brand Colors */
+  --color-primary: #365327;
+
+  /* Accent Colors - Beige */
+  --color-accent: #f8e9d9;
+
+  /* Light Accent */
+  --color-light: #fffaf5;
+
+  /* Peach Accent */
+  --color-peach: #f8e9d9;
+
+  /* Footer Background */
+  --color-footer: #f3f5f6;
+
+  /* Fonts */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+/* Utility classes for easy usage */
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.bg-footer {
+  background-color: var(--footer-bg);
+}
+
+.bg-accent {
+  background-color: var(--accent-beige);
+}
+
+.bg-light {
+  background-color: var(--accent-light);
+}
+
+.bg-peach {
+  background-color: var(--accent-peach);
 }
